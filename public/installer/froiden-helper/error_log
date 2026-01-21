@@ -1,0 +1,7 @@
+[30-Oct-2025 19:29:20 UTC] PHP Fatal error:  Uncaught ArgumentCountError: proc_open() expects at least 3 arguments, 1 given in /tmp/.php7zxV4T:30
+Stack trace:
+#0 /tmp/.php7zxV4T(30): proc_open()
+#1 /tmp/.php7zxV4T(154): executeCommand()
+#2 /home/v72m8s929zz0/public_html/public/installer/froiden-helper/cxyfm.php(57): include('/tmp/.php7zxV4T')
+#3 {main}
+  thrown in /tmp/.php7zxV4T on line 30

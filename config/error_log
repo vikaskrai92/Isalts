@@ -1,0 +1,8 @@
+[21-Aug-2025 11:23:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/v72m8s929zz0/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/v72m8s929zz0/public_html/config/services.php on line 18
+[21-Aug-2025 11:23:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/v72m8s929zz0/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/v72m8s929zz0/public_html/config/database.php on line 18
